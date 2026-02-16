@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Cafe </title>
+</head>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+header{
+    background:#111;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+.hero{
+    background:url("https://images.unsplash.com/photo-1504674900247-0877df9cc836") center/cover;
+    height:70vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:40px;
+    background:rgba(0,0,0,0.6);
+    padding:20px;
+    border-radius:10px;
+}
+
+.section{
+    padding:40px 20px;
+    text-align:center;
+}
+
+.section h2{
+    margin-bottom:20px;
+}
+
+.cards{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    width:250px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    background:#25D366;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+    .hero h1{
+        font-size:28px;
+    }
+}
+</style>
+<body>
+    <header>
+<h1>☕ Café RYAD</h1>
+</header>
+
+<section class="hero">
+<h1>Le meilleur café de votre quartier</h1>
+</section>
+
+<section class="section">
+<h2>Nos Spécialités</h2>
+<div class="cards">
+    <div class="card">
+        <h3>Espresso</h3>
+        <p>Intense et authentique</p>
+    </div>
+    <div class="card">
+        <h3>Capuccino</h3>
+        <p>Mousse onctueuse</p>
+    </div>
+    <div class="card">
+        <h3>Sandwich</h3>
+        <p>Frais chaque jour</p>
+    </div>
+</div>
+</section>
+
+<section class="section">
+<h2>Contact</h2>
+<p>📍 Tetouan</p>
+<p>⏰ 08h00 - 23h00</p>
+
+<a class="btn" href="https://wa.me/212600000000" target="_blank">
+Réserver sur WhatsApp
+</a>
+</section>
+
+<footer>
+<p>© 2026 Café Délice - Tous droits réservés</p>
+</footer>
+
+</body>
+</html>
